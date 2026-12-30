@@ -1,0 +1,9 @@
+readings.db
+readings.db-journal
+readings.db-wal
+readings.db-shm
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
